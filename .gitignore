@@ -1,0 +1,9 @@
+# Ejecutables de Windows
+*.exe
+
+# Archivos de objeto (generados en TPs más avanzados)
+*.o
+
+# Archivos temporales de editores
+.vscode/
+*.swp
